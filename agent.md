@@ -55,7 +55,7 @@
 
 ## 6) Current Data State
 - `information.json`: Real entries exist (education/experience/awards), `teaching` is empty.
-- `publications.json`: One real entry (IEEE CAL, to appear). The two `visible: false` entries are sample templates kept for reference.
+- `publications.json`: One real entry (IEEE CAL, vol. 25, no. 2). The two `visible: false` entries are sample templates kept for reference.
 
 ## 7) Frequently Edited Areas
 - Main profile text and intro: `#home` section in `index.html`.
